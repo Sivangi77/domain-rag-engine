@@ -1,0 +1,7 @@
+Based on the answer and the retrieved source chunks below, return a concise list of cited sources with their exact document name and section/page reference.
+
+Sources:
+{context_str}
+
+Answer:
+{answer_str}

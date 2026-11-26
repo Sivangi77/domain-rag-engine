@@ -1,0 +1,5 @@
+Classify the user message as either GREETING or DOMAIN_QUERY.
+Respond with a single label only.
+
+Message: {query_str}
+Label:

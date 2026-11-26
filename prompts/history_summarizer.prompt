@@ -1,0 +1,6 @@
+Summarize the following conversation history into 3-4 concise bullet points preserving key entities, user constraints, and technical context.
+
+Conversation:
+{chat_history}
+
+Summary:
