@@ -1,0 +1,5 @@
+Check if the text below contains abusive, hateful, or unsafe content.
+Reply ONLY with SAFE or BLOCKED.
+
+Text: {text_str}
+Status:
