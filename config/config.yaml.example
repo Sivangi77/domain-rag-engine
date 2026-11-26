@@ -1,0 +1,11 @@
+qdrant:
+  host: "localhost"
+  port: 6333
+  collection_name: "domain_docs"
+retrieval:
+  top_k: 5
+  chunk_size: 512
+  chunk_overlap: 64
+llm:
+  model: "gemini-2.5-flash"
+  temperature: 0.2

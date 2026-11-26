@@ -1,0 +1,9 @@
+Answer the user's question strictly using the provided context chunks.
+If the context does not contain enough information, state that clearly instead of guessing.
+Cite source document names inline using [source] notation.
+
+Context:
+{context_str}
+
+Question: {query_str}
+Answer:
